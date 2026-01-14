@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  nginx:
+    image: nginx:alpine
+    container_name: nginx-proxy
+    ports:
+      - "80:80"
+    volumes:
+      - ./conf:/etc/nginx/conf.d
+      - ./certs:/etc/nginx/certs
+      - ./logs:/var/log/nginx
+    restart: unless-stopped
