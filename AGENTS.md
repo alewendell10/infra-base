@@ -26,3 +26,6 @@ Prioridad: corrección, seguridad, trazabilidad y continuidad real antes que min
 - Preservar el historial útil y las tareas existentes; no regenerar ni sobrescribir TASKS.md a partir de una plantilla.
 - Si el bloque no produjo cambios reales o no hay permisos de escritura, no simular actualizaciones: informar explícitamente que TASKS.md sigue pendiente.
 - No hacer commits ni pushes adicionales fuera de los permisos autorizados para la sesión. No convertir la actualización documental en permiso para despliegues o cambios de producción.
+
+## Política global compartida
+Aplicar la política AW v1.1 en `policies/AW-DEVELOPMENT-POLICY.md` de este repositorio. La copia central de referencia está en `alewendell10/infra-base/policies/AW-DEVELOPMENT-POLICY.md`. Si una copia local difiere de la central, no actualizarla silenciosamente ni ignorar reglas más restrictivas; informar la divergencia.
