@@ -11,3 +11,11 @@
 8. No realizar migraciones destructivas, cambios de credenciales o acciones de alto impacto sin aprobación específica.
 
 Las reglas particulares del proyecto y las restricciones más estrictas prevalecen.
+
+## Actualización obligatoria de TASKS.md al cerrar un bloque
+- Consultar TASKS.md y contrastarlo con Git antes de comenzar.
+- Actualizar TASKS.md al finalizar cada bloque de desarrollo autorizado, idealmente en el mismo commit. Marcar tareas completadas solo con evidencia y pruebas verificables; incluir referencias de commit y resultados relevantes.
+- Registrar avances parciales, bloqueos con causa y condición de desbloqueo, y el próximo bloque concreto.
+- Preservar tareas e historial existentes; nunca regenerar el archivo desde una plantilla ni inventar resultados.
+- No guardar secretos ni logs extensos. Si no hay cambios reales o permisos de escritura, informar que la actualización quedó pendiente.
+- No efectuar pushes ni despliegues adicionales fuera del alcance autorizado.
