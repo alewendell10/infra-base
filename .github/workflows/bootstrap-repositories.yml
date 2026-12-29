@@ -1,0 +1,24 @@
+name: Bootstrap AW repositories
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * *'
+permissions:
+  contents: read
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/create-github-app-token@v1
+        id: app-token
+        with:
+          app-id: ${{ vars.AW_BOOTSTRAP_APP_ID }}
+          private-key: ${{ secrets.AW_BOOTSTRAP_APP_PRIVATE_KEY }}
+          owner: alewendell10
+      - name: Bootstrap missing files
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          GH_OWNER: alewendell10
+        run: python3 scripts/bootstrap_repositories.py
