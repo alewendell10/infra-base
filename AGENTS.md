@@ -16,3 +16,13 @@ Cuando el usuario indique "continuar", "avanzá" o una instrucción equivalente,
 10. No ejecutar despliegues de producción, migraciones destructivas, cambios de credenciales, eliminación de datos ni modificaciones de seguridad de alto impacto sin autorización específica.
 
 Prioridad: corrección, seguridad, trazabilidad y continuidad real antes que minimizar tokens. Las instrucciones particulares de este repositorio y las órdenes explícitas del usuario prevalecen cuando sean más restrictivas.
+
+## Actualización obligatoria de TASKS.md al cerrar un bloque
+
+- Antes de implementar, consultar TASKS.md y contrastarlo con el estado real de Git y el código; las tareas del archivo son planificación, no prueba de ejecución.
+- Al finalizar cada bloque de desarrollo, actualizar TASKS.md en el mismo commit del bloque o en un commit documental inmediatamente posterior. Marcar [x] solo si existen pruebas o evidencia verificable; registrar referencia a commit y resultado de validación cuando corresponda.
+- Para tareas parciales, conservar [ ] y describir el avance y siguiente acción. Para bloqueos, indicar causa, evidencia y condición para desbloquear.
+- Registrar un breve resumen de continuidad: último bloque, verificación, próximo bloque concreto y dependencias, sin copiar logs extensos ni secretos.
+- Preservar el historial útil y las tareas existentes; no regenerar ni sobrescribir TASKS.md a partir de una plantilla.
+- Si el bloque no produjo cambios reales o no hay permisos de escritura, no simular actualizaciones: informar explícitamente que TASKS.md sigue pendiente.
+- No hacer commits ni pushes adicionales fuera de los permisos autorizados para la sesión. No convertir la actualización documental en permiso para despliegues o cambios de producción.
